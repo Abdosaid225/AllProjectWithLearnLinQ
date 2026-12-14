@@ -1,0 +1,7 @@
+C:\Users\Abdo Said\source\repos\SuperMarketsystem1\SuperMarketsystem1\obj\Debug\SuperMarketsystem1.csproj.AssemblyReference.cache
+C:\Users\Abdo Said\source\repos\SuperMarketsystem1\SuperMarketsystem1\obj\Debug\SuperMarketsystem1.csproj.CoreCompileInputs.cache
+C:\Users\Abdo Said\source\repos\SuperMarketsystem1\SuperMarketsystem1\bin\Debug\SuperMarketsystem1.exe.config
+C:\Users\Abdo Said\source\repos\SuperMarketsystem1\SuperMarketsystem1\bin\Debug\SuperMarketsystem1.exe
+C:\Users\Abdo Said\source\repos\SuperMarketsystem1\SuperMarketsystem1\bin\Debug\SuperMarketsystem1.pdb
+C:\Users\Abdo Said\source\repos\SuperMarketsystem1\SuperMarketsystem1\obj\Debug\SuperMarketsystem1.exe
+C:\Users\Abdo Said\source\repos\SuperMarketsystem1\SuperMarketsystem1\obj\Debug\SuperMarketsystem1.pdb
