@@ -16,16 +16,6 @@ Project Structure
 
 Prerequisites
 
-• .NET SDK (version 8.0 or later)
+• .NET SDK (version 10.0 )
 
-How to Run
 
-1. Clone the repository:bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-Use code with caution.
-2. Navigate to the project directory:bash
-cd SuperMarketsystem1
-Use code with caution.
-3. Run the application:bash
-dotnet run
-Use code with caution.
